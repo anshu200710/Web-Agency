@@ -1,5 +1,5 @@
 import React from "react";
-import { Facebook, Twitter, Linkedin, Mail, Phone } from "lucide-react";
+import { Facebook, Twitter, Linkedin,Github, Mail, Phone } from "lucide-react";
 
 
 const Footer = () => {
@@ -46,9 +46,9 @@ const Footer = () => {
             <li className="flex items-center gap-2"><Phone size={16} /> +91 8882374849</li>
           </ul>
           <div className="flex gap-3 mt-4">
-            <a href="#" className="p-2 bg-gray-800 hover:bg-blue-600 rounded-full transition"><Facebook size={16} /></a>
+            <a href="https://github.com/anshu200710/" className="p-2 bg-gray-800 hover:bg-blue-600 rounded-full transition"><Github size={16} /></a>
             <a href="#" className="p-2 bg-gray-800 hover:bg-sky-500 rounded-full transition"><Twitter size={16} /></a>
-            <a href="#" className="p-2 bg-gray-800 hover:bg-blue-700 rounded-full transition"><Linkedin size={16} /></a>
+            <a href="https://www.linkedin.com/in/anshu-webdeveloper2007?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" className="p-2 bg-gray-800 hover:bg-blue-700 rounded-full transition"><Linkedin size={16} /></a>
           </div>
         </div>
       </div>

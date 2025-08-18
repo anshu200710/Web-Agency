@@ -8,8 +8,8 @@ const Navbar = () => {
 
   const navLinks = [
     { name: "Home", href: "/" },
-    { name: "About Us", href: "/about" },
-    { name: "Services", href: "#services" },
+    { name: "About Us", href: "/website" },
+    { name: "Services", href: "/services" },
     { name: "Contact", href: "/contact" },
   ];
 
@@ -18,7 +18,7 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-16 items-center">
           {/* Logo */}
-          <div onClick={navigate('/')} className="flex items-center space-x-0 z-10">
+          <div onClick={()=> navigate('/')} className="flex items-center space-x-0 z-10">
             <img src={assets.logo_icon} alt="Pixnity" className="h-16 w-auto" />
             <span
               className={`text-xl font-semibold ${
